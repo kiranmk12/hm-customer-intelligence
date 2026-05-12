@@ -69,9 +69,10 @@ XGBoost achieved 90% accuracy and 0.96 AUC.
 SHAP explainability shows frequency and monetary as top churn drivers.
 
 ### Notebook 05 — SQL Analysis
-Loaded all data into SQL Server. Created star schema with indexes.
+Loaded all data into SQL Server. Designed star schema structure
+with FactTransactions, DimCustomer and DimProduct tables.
+Created clustered and non-clustered indexes for query optimization.
 Built analytical queries, stored procedure and views.
-
 ## SQL Highlights
 - Cohort retention analysis using CTEs and window functions
 - Weekly churn report stored procedure with dynamic parameters
